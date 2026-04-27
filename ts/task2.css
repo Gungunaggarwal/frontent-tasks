@@ -1,0 +1,14 @@
+.container {
+    width: 200px;
+    height: 200px;
+    background-color: lightblue;
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.container:hover {
+    opacity: 0;
+}

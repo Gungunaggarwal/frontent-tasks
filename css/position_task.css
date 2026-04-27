@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main{
+    height:400px;
+    width: 300px;
+    border: 2px solid black;
+    position: relative;
+}
+.div{
+    height:30%;
+    width:30%;
+    
+}
+#box1:hover{
+    top: 0px;
+    left: 0px;
+    
+   
+    position: absolute;
+    z-index: 3;
+}
+#box2:hover{
+   
+    top: 30px;
+    left: 30px;
+    
+    position: absolute;
+    z-index: 2;
+}
+#box3:hover{
+ 
+    top: 60px;
+    left: 60px;
+   
+    position: absolute;
+    z-index: 1;
+}
+img{
+    height:30%;
+    width:30%;
+    position: absolute;
+  
+}

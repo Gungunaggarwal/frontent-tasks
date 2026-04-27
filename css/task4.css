@@ -1,0 +1,49 @@
+body{
+
+    background-color:black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.box img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+  
+    
+
+}
+
+
+.box{
+    width: 300px;
+   
+    padding: 20px;
+   
+   
+    border-radius: 25px;
+    text-align: center;
+    background-color: gray;
+}
+
+.box h3{
+   
+    color: yellow;
+}
+
+
+
+button {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
